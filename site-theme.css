@@ -1,0 +1,144 @@
+/* =============================================================
+   Sofa Stitch — shared theme for ALL pages except the homepage
+   (category pages, /sofas/ product pages, delivery/returns/
+   privacy/terms). Loaded after each page's own <style>, so it
+   restyles them to match the homepage: cream background,
+   Cormorant Garamond headings, Jost text, square corners.
+   Edit here once and every page updates.
+   ============================================================= */
+
+/* Fallback fonts sized like the webfonts, so text doesn't jump when they load */
+@font-face{font-family:'Cormorant Fallback';src:local('Times New Roman'),local('Tinos'),local('Liberation Serif'),local('Noto Serif'),local('serif');size-adjust:96.98%;ascent-override:95.27%;descent-override:29.59%;line-gap-override:0%}
+@font-face{font-family:'Jost Fallback';src:local('Arial'),local('Helvetica'),local('Roboto'),local('Liberation Sans'),local('sans-serif');size-adjust:96.01%;ascent-override:111.45%;descent-override:39.06%;line-gap-override:0%}
+
+:root{--bg:#FBF9F5;--bg2:#F4EFE7;--bg3:#EAE3D7;--gold:#A9813A;--gold-light:#C9A35E;--gold-deep:#86652A;--ink:#17140F;--ink-soft:#221E18;--text:#1D1A15;--text-muted:#6E675C;--border:#E4DCCF;--green:#25D366;
+  --serif:'Cormorant Garamond','Cormorant Fallback',serif;--sans:'Jost','Jost Fallback',sans-serif;--ease:cubic-bezier(.16,1,.3,1)}
+
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:400;letter-spacing:.005em;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold);color:#fff}
+h1,h2,.footer-brand-name,.card h3,.price,.promise-title,.ss-step b,.ss-cta-title{font-family:var(--serif)}
+h1{font-weight:500;letter-spacing:-.02em;line-height:1.02;color:var(--ink)}
+h2{font-weight:500;letter-spacing:-.01em;color:var(--ink)}
+h3{font-family:var(--sans);font-weight:500}
+
+/* Announcement bar */
+.ss-announce{display:flex;align-items:center;justify-content:center;gap:22px;height:36px;padding:0 12px;background:var(--ink);color:rgba(244,239,231,.82);
+  font-size:11px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;overflow:hidden}
+.ss-announce b{color:var(--gold-light);font-weight:500}
+.ss-announce .sep{display:block;width:5px;height:5px;background:var(--gold);transform:rotate(45deg);flex-shrink:0}
+@media (max-width:760px){.ss-announce{font-size:10px;letter-spacing:.1em;gap:10px}.ss-announce .ann-x{display:none}}
+@media (max-width:480px){.ss-announce>span:nth-of-type(2),.ss-announce>i.sep:first-of-type{display:none}}
+
+/* Nav (both templates) */
+nav.site,body>nav{padding:18px 56px;background:rgba(251,249,245,.88);border-bottom:1px solid var(--border)}
+.nav-logo img{height:48px}
+.nav-links{gap:36px}
+.nav-links a{font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.16em;color:var(--text)}
+.nav-links a:not(.nav-cta):hover{color:var(--gold-deep)}
+.nav-cta{background:var(--ink)!important;color:#F4EFE7!important;padding:13px 24px!important;border-radius:0!important;letter-spacing:.16em!important;font-weight:500!important;transition:background .3s}
+.nav-cta:hover{background:var(--gold)!important}
+@media (max-width:720px){nav.site,body>nav{padding:12px 20px}.nav-cta{padding:11px 16px!important}}
+
+/* Breadcrumb */
+.crumb{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted)}
+.crumb a:hover{color:var(--gold-deep)}
+
+/* ---------- PRODUCT PAGES ---------- */
+.wrap{padding-top:36px}
+.gallery .main{border-radius:2px;border:0;background:var(--bg3)}
+.thumbs img{border-radius:0;border:1px solid transparent;opacity:.6;transition:opacity .3s,border-color .3s}
+.thumbs img:hover,.thumbs img.active{opacity:1;border-color:var(--gold)}
+.collab{font-size:10px;letter-spacing:.28em;font-weight:500;color:var(--gold-deep)}
+.pdp h1{font-size:clamp(40px,4.4vw,60px);margin:12px 0 14px}
+.price{font-size:42px;font-weight:600;color:var(--ink);margin:14px 0 6px}
+.price span{font-family:var(--sans);font-size:13px;letter-spacing:.04em;font-weight:400}
+.pdesc{font-size:16px;font-weight:300;line-height:1.8}
+.feats li{font-weight:300}
+.feats li::before{content:'';top:15px;width:12px;height:1px;background:var(--gold)}
+.cta{border-radius:0;padding:17px 30px;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;transition:transform .5s var(--ease),box-shadow .3s,filter .2s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 12px 26px -10px rgba(37,211,102,.6);filter:none}
+.trust{border-top-color:var(--border)}
+.trust div{font-weight:300}
+.trust strong{font-weight:500;font-size:13px;letter-spacing:.04em}
+.promise{background:#fff;border:1px solid var(--border);border-left:2px solid var(--gold);border-radius:0;padding:24px 26px}
+.promise-title{font-size:26px;font-weight:500;line-height:1.1}
+.promise-grid div{font-weight:300}
+.promise-grid strong{font-weight:500}
+
+/* ---------- CATEGORY PAGES ---------- */
+.cat-intro{max-width:760px;margin-bottom:44px}
+.cat-intro h1{font-size:clamp(46px,6vw,84px);margin-bottom:20px}
+.cat-intro p{font-size:17px;font-weight:300;line-height:1.75}
+.grid{gap:56px 28px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{border:0;border-radius:0;background:transparent;overflow:visible}
+.card:hover{box-shadow:none;transform:none}
+.card img{aspect-ratio:5/4;border-radius:2px;background:var(--bg3);transition:transform 1.2s var(--ease)}
+.card>img{display:block}
+.card{position:relative}
+.card .card-body{padding:22px 2px 0}
+.card .cl{font-size:10px;letter-spacing:.26em;font-weight:500;color:var(--gold-deep)}
+.card h3{font-size:30px;font-weight:500;line-height:1.05;margin:10px 0 10px;transition:color .3s}
+.card:hover h3{color:var(--gold-deep)}
+.card p{font-size:14px;font-weight:300;line-height:1.7}
+.card .cp{font-family:var(--serif);font-size:26px;font-weight:600;border-top:1px solid var(--border);padding-top:14px}
+.card .cp span{font-family:var(--sans)}
+
+/* ---------- POLICY PAGES ---------- */
+header.page{border-bottom-color:var(--border)}
+.kicker{font-size:10px;letter-spacing:.28em;font-weight:500;color:var(--gold-deep)}
+header.page h1{font-size:clamp(46px,6vw,76px)}
+.wrap h2{font-size:32px;line-height:1.1}
+.lead{font-weight:300}
+.note,.toc{background:#fff;border-radius:0}
+.note{border-left:2px solid var(--gold)}
+/* The contents box is a <nav>, so it was inheriting the sticky top-bar layout */
+nav.toc{display:block;position:static;z-index:auto;padding:22px 26px;background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid var(--border);border-radius:0}
+nav.toc p{font-family:var(--sans);font-size:10px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep)}
+.wrap .cta{background:var(--ink);color:#F4EFE7}
+.wrap .cta:hover{background:var(--gold-deep);box-shadow:none}
+/* product pages keep the WhatsApp-green order button */
+.pdp .cta{background:var(--green);color:#fff}
+.pdp .cta:hover{background:var(--green);color:#fff;box-shadow:0 12px 26px -10px rgba(37,211,102,.6)}
+
+/* ---------- ZERO-RISK STEPS (added to shop pages) ---------- */
+.ss-steps{background:var(--bg2);padding:96px 24px}
+.ss-steps-in{max-width:1120px;margin:0 auto}
+.ss-eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:10px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:18px}
+.ss-eyebrow::before{content:'';width:36px;height:1px;background:var(--gold)}
+.ss-steps h2{font-size:clamp(36px,4.6vw,64px);line-height:1;margin:0 0 16px}
+.ss-steps h2 em,.ss-cta-title em{color:var(--gold);font-weight:400}
+.ss-steps-lead{color:var(--text-muted);font-weight:300;font-size:16px;max-width:520px;margin-bottom:56px}
+.ss-step-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:36px}
+.ss-step span{display:block;font-family:var(--serif);font-size:84px;font-weight:500;line-height:1;color:transparent;-webkit-text-stroke:1px var(--gold);margin-bottom:18px}
+.ss-step.final span{color:var(--gold)}
+.ss-step b{display:block;font-size:24px;font-weight:500;color:var(--ink);margin-bottom:8px}
+.ss-step p{font-size:14px;font-weight:300;line-height:1.7;color:var(--text-muted)}
+.ss-steps .ss-btn{margin-top:52px}
+.ss-btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold-light);color:var(--ink);text-decoration:none;padding:17px 30px;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;transition:transform .5s var(--ease),box-shadow .3s,background .3s}
+.ss-btn:hover{background:#D8B571;transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(201,163,94,.55);color:var(--ink)}
+.ss-btn svg{width:18px;height:18px;fill:currentColor}
+@media (max-width:900px){.ss-step-grid{grid-template-columns:1fr 1fr;gap:36px 20px}.ss-steps{padding:72px 22px}.ss-step span{font-size:64px}}
+@media (max-width:520px){.ss-step-grid{grid-template-columns:1fr}.ss-steps .ss-btn{width:100%;justify-content:center}}
+
+/* Mobile sticky order bar (product pages) */
+.ss-mbar{display:none}
+@media (max-width:820px){
+  .ss-mbar{position:fixed;left:0;right:0;bottom:0;z-index:120;display:flex;align-items:center;justify-content:space-between;gap:14px;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(251,249,245,.97);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    border-top:1px solid var(--border);box-shadow:0 -6px 24px rgba(0,0,0,.08)}
+  .ss-mbar-t{display:flex;flex-direction:column;line-height:1.3;min-width:0}
+  .ss-mbar-t strong{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--ink)}
+  .ss-mbar-t span{font-size:11px;color:var(--text-muted);letter-spacing:.03em}
+  .ss-mbar a{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;padding:13px 18px;font-size:12px;font-weight:500;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
+  .ss-mbar a svg{width:16px;height:16px;fill:currentColor}
+  body.has-mbar footer{padding-bottom:110px}
+}
+
+/* ---------- FOOTER ---------- */
+footer{border-top:0;padding:88px 56px 36px}
+.footer-brand-name{font-size:34px;font-weight:500;font-style:italic}
+.footer-brand-name span{color:var(--gold-light)}
+.footer-tagline,.footer-address{font-weight:300}
+.footer-heading{letter-spacing:.28em;color:var(--gold-light);font-weight:500}
+.footer-links a{font-weight:300}
+@media (max-width:720px){footer{padding:64px 22px 30px}}
