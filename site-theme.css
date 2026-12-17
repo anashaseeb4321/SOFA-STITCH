@@ -11,12 +11,12 @@
 @font-face{font-family:'Cormorant Fallback';src:local('Times New Roman'),local('Tinos'),local('Liberation Serif'),local('Noto Serif'),local('serif');size-adjust:96.98%;ascent-override:95.27%;descent-override:29.59%;line-gap-override:0%}
 @font-face{font-family:'Jost Fallback';src:local('Arial'),local('Helvetica'),local('Roboto'),local('Liberation Sans'),local('sans-serif');size-adjust:96.01%;ascent-override:111.45%;descent-override:39.06%;line-gap-override:0%}
 
-:root{--bg:#FBF9F5;--bg2:#F4EFE7;--bg3:#EAE3D7;--gold:#A9813A;--gold-light:#C9A35E;--gold-deep:#86652A;--ink:#17140F;--ink-soft:#221E18;--text:#1D1A15;--text-muted:#6E675C;--border:#E4DCCF;--green:#25D366;
+:root{--bg:#FBF9F5;--bg2:#F4EFE7;--bg3:#EAE3D7;--gold:#A9813A;--gold-light:#C9A35E;--gold-deep:#86652A;--ink:#17140F;--ink-soft:#221E18;--text:#1D1A15;--text-muted:#6E675C;--border:#E4DCCF;--green:#15803D;
   --serif:'Cormorant Garamond','Cormorant Fallback',serif;--sans:'Jost','Jost Fallback',sans-serif;--ease:cubic-bezier(.16,1,.3,1)}
 
 body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:400;letter-spacing:.005em;-webkit-font-smoothing:antialiased}
 ::selection{background:var(--gold);color:#fff}
-h1,h2,.footer-brand-name,.card h3,.price,.promise-title,.ss-step b,.ss-cta-title{font-family:var(--serif)}
+h1,h2,.footer-brand-name,.card h3,.card h2,.price,.promise-title,.ss-step b,.ss-cta-title{font-family:var(--serif)}
 h1{font-weight:500;letter-spacing:-.02em;line-height:1.02;color:var(--ink)}
 h2{font-weight:500;letter-spacing:-.01em;color:var(--ink)}
 h3{font-family:var(--sans);font-weight:500}
@@ -77,8 +77,8 @@ nav.site,body>nav{padding:18px 56px;background:rgba(251,249,245,.88);border-bott
 .card{position:relative}
 .card .card-body{padding:22px 2px 0}
 .card .cl{font-size:10px;letter-spacing:.26em;font-weight:500;color:var(--gold-deep)}
-.card h3{font-size:30px;font-weight:500;line-height:1.05;margin:10px 0 10px;transition:color .3s}
-.card:hover h3{color:var(--gold-deep)}
+.card h3,.grid .card h2{font-size:30px;font-weight:500;line-height:1.05;margin:10px 0 10px;transition:color .3s}
+.card:hover h3,.card:hover h2{color:var(--gold-deep)}
 .card p{font-size:14px;font-weight:300;line-height:1.7}
 .card .cp{font-family:var(--serif);font-size:26px;font-weight:600;border-top:1px solid var(--border);padding-top:14px}
 .card .cp span{font-family:var(--sans)}
@@ -142,3 +142,6 @@ footer{border-top:0;padding:88px 56px 36px}
 .footer-heading{letter-spacing:.28em;color:var(--gold-light);font-weight:500}
 .footer-links a{font-weight:300}
 @media (max-width:720px){footer{padding:64px 22px 30px}}
+.footer-copy{color:rgba(255,255,255,.62)}
+.footer-copy a{color:rgba(255,255,255,.75)}
+.pdp .cta:hover,.ss-mbar a:hover{background:#166534}

@@ -65,8 +65,8 @@
       '#ssConsent a{color:#D4AC50}' +
       '#ssConsent .ss-consent-btns{display:flex;gap:10px;flex-wrap:wrap}' +
       '#ssConsent button{font-family:inherit;font-size:14px;font-weight:600;padding:10px 20px;border-radius:4px;cursor:pointer;border:none}' +
-      '#ssConsent .ss-accept{background:#B8902A;color:#fff}' +
-      '#ssConsent .ss-accept:hover{background:#D4AC50}' +
+      '#ssConsent .ss-accept{background:#86652A;color:#fff}' +
+      '#ssConsent .ss-accept:hover{background:#17140F}' +
       '#ssConsent .ss-reject{background:transparent;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.25)}' +
       '#ssConsent .ss-reject:hover{color:#fff;border-color:rgba(255,255,255,.5)}';
     document.head.appendChild(css);

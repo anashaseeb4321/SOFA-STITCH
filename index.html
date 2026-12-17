@@ -42,9 +42,6 @@ fbq('consent', 'revoke');
 try{ if(localStorage.getItem('ss_consent')==='granted') fbq('consent','grant'); }catch(e){}
 fbq('track', 'PageView');
 </script>
-<noscript><img loading="lazy" height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=961096633131880&ev=PageView&noscript=1"
-/></noscript>
 <!-- End Meta Pixel Code -->
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
@@ -102,7 +99,7 @@ src="https://www.facebook.com/tr?id=961096633131880&ev=PageView&noscript=1"
     --text-muted: #6B6860;
     --border: #E7E1D8;
     --white: #FFFFFF;
-    --green: #25D366;
+    --green: #15803D;
     /* Elevation — soft, warm-tinted shadows (brand depth, not flat borders) */
     --shadow-sm: 0 1px 2px rgba(43,35,18,0.04), 0 2px 8px rgba(43,35,18,0.05);
     --shadow-md: 0 6px 18px rgba(43,35,18,0.08), 0 2px 6px rgba(43,35,18,0.04);
@@ -1082,7 +1079,7 @@ src="https://www.facebook.com/tr?id=961096633131880&ev=PageView&noscript=1"
     flex-wrap: wrap;
     gap: 12px;
   }
-  .footer-copy { font-size: 13px; color: rgba(255,255,255,0.42); }
+  .footer-copy { font-size: 13px; color: rgba(255,255,255,0.62); }
 
   /* ── WHATSAPP FLOAT ── */
   .wa-float {
@@ -2307,6 +2304,8 @@ nav:has(.nav-burger.open){z-index:300}
 </style>
 </head>
 <body>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=961096633131880&ev=PageView&noscript=1" alt=""></noscript>
 <div id="ssLoader" aria-hidden="true"><div class="ssl-inner"><div class="ssl-word"><span>Sofa</span><span>Stitch</span></div><div class="ssl-line"></div></div></div>
 <script>try{if(sessionStorage.getItem('ss_l')||matchMedia('(prefers-reduced-motion: reduce)').matches){document.getElementById('ssLoader').remove();document.documentElement.classList.add('ss-noload')}else sessionStorage.setItem('ss_l','1')}catch(e){}</script>
 
@@ -4331,8 +4330,8 @@ sizeLine + '\n' +
   #ssConsent a{color:#D4AC50}
   #ssConsent .ss-consent-btns{display:flex;gap:10px;flex-wrap:wrap}
   #ssConsent button{font-family:inherit;font-size:14px;font-weight:600;padding:10px 20px;border-radius:4px;cursor:pointer;border:none}
-  #ssConsent .ss-accept{background:#B8902A;color:#fff}
-  #ssConsent .ss-accept:hover{background:#D4AC50}
+  #ssConsent .ss-accept{background:#86652A;color:#fff}
+  #ssConsent .ss-accept:hover{background:#17140F}
   #ssConsent .ss-reject{background:transparent;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.25)}
   #ssConsent .ss-reject:hover{color:#fff;border-color:rgba(255,255,255,.5)}
 </style>
